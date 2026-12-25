@@ -239,21 +239,21 @@ After installing dependencies you can customize the colors via `npx cbmp` Node C
 
 ##### `yarn render` aberration
 
-Here are the default commands we used for generating the Google Cursor's bitmaps and packed them into `yarn render`:
+`yarn render` deletes the bitmaps of the four default variants and renders them again from [render.json](./render.json),
+which contains the colors of each variant.
 
-```bash
-npx cbmp -d 'svg' -n 'GoogleDot-Blue' -bc '#4285F4' -oc '#FFFFFF'
-npx cbmp -d 'svg' -n 'GoogleDot-Black' -bc '#000000' -oc '#FFFFFF'
-npx cbmp -d 'svg' -n 'GoogleDot-White' -bc '#FFFFFF' -oc '#000000'
-npx cbmp -d 'svg' -n 'GoogleDot-Red' -bc '#FF0000' -oc '#FFFFFF'
-```
+> **Note**
+> Render `svg/animated` with Puppeteer (`"use": "puppeteer"` or `--puppeteer`), because the default renderer of `cbmp` only
+> saves a still image. Render `svg/static` with the default renderer, because Puppeteer can split a still cursor into
+> several frames. `fps` controls how many frames are captured.
 
 #### Examples
 
 Lets generate modern GoogleDot with green base color and black outline:
 
 ```bash
-npx cbmp -d 'svg' -n 'GoogleDot-Hacker' -bc '#00FE00' -oc '#000000'
+npx cbmp -d 'svg/static' -o 'bitmaps/GoogleDot-Hacker' -bc '#00FE00' -oc '#000000'
+npx cbmp -d 'svg/animated' -o 'bitmaps/GoogleDot-Hacker' -bc '#00FE00' -oc '#000000' --puppeteer -fps 2
 ```
 
 After rendering custom color you have to build cursor through `ctgen`:
@@ -267,28 +267,32 @@ Afterwards, Generated theme can be found in the `themes` directory.
 ###### GoogleDot Gruvbox
 
 ```bash
-npx cbmp -d 'svg' -n 'GoogleDot-Gruvbox' -bc '#282828' -oc '#EBDBB2'
+npx cbmp -d 'svg/static' -o 'bitmaps/GoogleDot-Gruvbox' -bc '#282828' -oc '#EBDBB2'
+npx cbmp -d 'svg/animated' -o 'bitmaps/GoogleDot-Gruvbox' -bc '#282828' -oc '#EBDBB2' --puppeteer -fps 2
 ctgen build.toml -d 'bitmaps/GoogleDot-Gruvbox' -n 'GoogleDot-Gruvbox' -c 'Groovy GoogleDot cursors.'
 ```
 
 ###### GoogleDot Solarized Dark
 
 ```bash
-npx cbmp -d 'svg' -n 'GoogleDot-Solarized-Dark' -bc '#002b36' -oc '#839496'
+npx cbmp -d 'svg/static' -o 'bitmaps/GoogleDot-Solarized-Dark' -bc '#002b36' -oc '#839496'
+npx cbmp -d 'svg/animated' -o 'bitmaps/GoogleDot-Solarized-Dark' -bc '#002b36' -oc '#839496' --puppeteer -fps 2
 ctgen build.toml -d 'bitmaps/GoogleDot-Solarized-Dark' -n 'GoogleDot-Solarized-Dark' -c 'Solarized Dark GoogleDot cursors.'
 ```
 
 ###### GoogleDot Solarized Light
 
 ```bash
-npx cbmp -d 'svg' -n 'GoogleDot-Solarized-Light' -bc '#839496' -oc '#002b36'
+npx cbmp -d 'svg/static' -o 'bitmaps/GoogleDot-Solarized-Light' -bc '#839496' -oc '#002b36'
+npx cbmp -d 'svg/animated' -o 'bitmaps/GoogleDot-Solarized-Light' -bc '#839496' -oc '#002b36' --puppeteer -fps 2
 ctgen build.toml -d 'bitmaps/GoogleDot-Solarized-Light' -n 'GoogleDot-Solarized-Light' -c 'Solarized Light GoogleDot cursors.'
 ```
 
 ###### GoogleDot Dracula
 
 ```bash
-npx cbmp -d 'svg' -n 'GoogleDot-Dracula' -bc '#282a36' -oc '#f8f8f2'
+npx cbmp -d 'svg/static' -o 'bitmaps/GoogleDot-Dracula' -bc '#282a36' -oc '#f8f8f2'
+npx cbmp -d 'svg/animated' -o 'bitmaps/GoogleDot-Dracula' -bc '#282a36' -oc '#f8f8f2' --puppeteer -fps 2
 ctgen build.toml -d 'bitmaps/GoogleDot-Dracula' -n 'GoogleDot-Dracula' -c 'Dracula GoogleDot cursors.'
 ```
 

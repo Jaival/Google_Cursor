@@ -1,0 +1,74 @@
+{
+  "GoogleDot-Blue": {
+    "dir": "svg/static",
+    "out": "bitmaps/GoogleDot-Blue",
+    "colors": [
+      { "match": "#00FF00", "replace": "#4285F4" },
+      { "match": "#0000FF", "replace": "#FFFFFF" }
+    ]
+  },
+  "GoogleDot-Blue-Animated": {
+    "dir": "svg/animated",
+    "out": "bitmaps/GoogleDot-Blue",
+    "use": "puppeteer",
+    "fps": 2,
+    "colors": [
+      { "match": "#00FF00", "replace": "#4285F4" },
+      { "match": "#0000FF", "replace": "#FFFFFF" }
+    ]
+  },
+  "GoogleDot-Black": {
+    "dir": "svg/static",
+    "out": "bitmaps/GoogleDot-Black",
+    "colors": [
+      { "match": "#00FF00", "replace": "#000000" },
+      { "match": "#0000FF", "replace": "#FFFFFF" }
+    ]
+  },
+  "GoogleDot-Black-Animated": {
+    "dir": "svg/animated",
+    "out": "bitmaps/GoogleDot-Black",
+    "use": "puppeteer",
+    "fps": 2,
+    "colors": [
+      { "match": "#00FF00", "replace": "#000000" },
+      { "match": "#0000FF", "replace": "#FFFFFF" }
+    ]
+  },
+  "GoogleDot-White": {
+    "dir": "svg/static",
+    "out": "bitmaps/GoogleDot-White",
+    "colors": [
+      { "match": "#00FF00", "replace": "#FFFFFF" },
+      { "match": "#0000FF", "replace": "#000000" }
+    ]
+  },
+  "GoogleDot-White-Animated": {
+    "dir": "svg/animated",
+    "out": "bitmaps/GoogleDot-White",
+    "use": "puppeteer",
+    "fps": 2,
+    "colors": [
+      { "match": "#00FF00", "replace": "#FFFFFF" },
+      { "match": "#0000FF", "replace": "#000000" }
+    ]
+  },
+  "GoogleDot-Red": {
+    "dir": "svg/static",
+    "out": "bitmaps/GoogleDot-Red",
+    "colors": [
+      { "match": "#00FF00", "replace": "#FF0000" },
+      { "match": "#0000FF", "replace": "#FFFFFF" }
+    ]
+  },
+  "GoogleDot-Red-Animated": {
+    "dir": "svg/animated",
+    "out": "bitmaps/GoogleDot-Red",
+    "use": "puppeteer",
+    "fps": 2,
+    "colors": [
+      { "match": "#00FF00", "replace": "#FF0000" },
+      { "match": "#0000FF", "replace": "#FFFFFF" }
+    ]
+  }
+}
