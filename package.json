@@ -2,12 +2,15 @@
   "dependencies": {
     "cbmp": "^1.1.1"
   },
+  "trustedDependencies": [
+    "puppeteer"
+  ],
   "scripts": {
-    "render": "node -e \"for (const v of ['Blue','Black','White','Red']) fs.rmSync('bitmaps/GoogleDot-' + v, { recursive: true, force: true })\" && npx cbmp render.json",
+    "render": "bun -e \"const fs = require('node:fs'); for (const v of ['Blue','Black','White','Red']) fs.rmSync('bitmaps/GoogleDot-' + v, { recursive: true, force: true })\" && bunx cbmp render.json",
     "build:googledot-blue": "ctgen build.toml -d 'bitmaps/GoogleDot-Blue' -n 'GoogleDot-Blue' -c 'Blue cursor theme inspired on Google'",
     "build:googledot-black": "ctgen build.toml -d 'bitmaps/GoogleDot-Black' -n 'GoogleDot-Black' -c 'Black cursor theme inspired on Google'",
     "build:googledot-white": "ctgen build.toml -d 'bitmaps/GoogleDot-White' -n 'GoogleDot-White' -c 'White cursor theme inspired on Google'",
     "build:googledot-red": "ctgen build.toml -d 'bitmaps/GoogleDot-Red' -n 'GoogleDot-Red' -c 'Red cursor theme inspired on Google'",
-    "build": "yarn build:googledot-blue && yarn build:googledot-black && yarn build:googledot-white && yarn build:googledot-red"
+    "build": "bun run build:googledot-blue && bun run build:googledot-black && bun run build:googledot-white && bun run build:googledot-red"
   }
 }
