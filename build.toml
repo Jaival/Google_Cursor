@@ -16,7 +16,7 @@ win_sizes = [32]
 x_hotspot = 100
 y_hotspot = 100
 x11_delay = 10
-win_delay = 1
+win_delay = 0.5
 
 [cursors.all-scroll]
 png = 'all-scroll.png'
@@ -176,6 +176,14 @@ png = 'pencil.png'
 x11_name = 'pencil'
 win_name = 'Handwriting'
 x11_symlinks = ['draft']
+
+[cursors.person]
+png = 'person.png'
+win_name = 'Person'
+
+[cursors.pin]
+png = 'pin.png'
+win_name = 'Pin'
 
 [cursors.plus]
 png = 'plus.png'
