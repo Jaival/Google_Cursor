@@ -1,18 +1,17 @@
+### Open For Work On [Upwork](https://www.upwork.com/freelancers/~01560515c0c2cc3df1)
+
 # Google Cursor
 
 An OpenSource cursor theme inspired by Google.
 
-[![Build](https://github.com/ful1e5/Google_Cursor/workflows/build/badge.svg)](https://github.com/ful1e5/Google_Cursor/actions?query=workflow%3Abuild)
+> Fork of [ful1e5/Google_Cursor](https://github.com/ful1e5/Google_Cursor) (originally created by [Abdulkaiz Khatri](https://github.com/ful1e5)) with additional pastel color variants, updated `cbmp` rendering, and automated releases.
+
+[![Build](https://github.com/Jaival/Google_Cursor/actions/workflows/build.yml/badge.svg)](https://github.com/Jaival/Google_Cursor/actions/workflows/build.yml)
 
 ## Notes
 
 -   All cursor's SVG files are found in [svg](./svg) directory or you can also find them on
     [Figma](https://www.figma.com/file/i7nfGDWCTWlNJlnhmvHDfh/Google-Cursor?node-id=0%3A1).
-
-<!-- If you're interested, you can learn more about "sponsor-spotlight" on
- https://dev.to/ful1e5/lets-give-recognition-to-those-supporting-our-work-on-github-sponsors-b00 -->
-
-![shoutout-sponsors](https://sponsor-spotlight.vercel.app/sponsor?login=ful1e5)
 
 ---
 
@@ -102,7 +101,7 @@ An OpenSource cursor theme inspired by Google.
 ### Easiest Way
 
 You can download latest `stable` & `development` releases from
-[Release Page](https://github.com/ful1e5/Google_Cursor/releases).
+[Release Page](https://github.com/Jaival/Google_Cursor/releases).
 
 ### Packages
 
@@ -196,7 +195,7 @@ Run the `uninstall.bat` script packed with the `.zip` archive
 ### Quick start
 
 1. Install [build prerequisites](#build-prerequisites) on your system
-2. `git clone https://github.com/ful1e5/Google_Cursor`
+2. `git clone https://github.com/Jaival/Google_Cursor`
 3. `cd Google_Cursor && bun run build`
 4. See [Installing Google Cursor](#installing-google-cursor).
 
@@ -334,7 +333,7 @@ ctgen build.toml -d 'bitmaps/GoogleDot-Dracula' -n 'GoogleDot-Dracula' -c 'Dracu
 
 # Bugs
 
-Bugs should be reported [here](https://github.com/ful1e5/Google_Cursor/issues) on the Github issues page.
+Bugs should be reported [here](https://github.com/Jaival/Google_Cursor/issues) on the Github issues page.
 
 # Getting Help
 
