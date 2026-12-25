@@ -146,9 +146,9 @@ Run the `uninstall.bat` script packed with the `.zip` archive
 -   Google Cursor build configuration and cursor hotspot settings are bundled in the `build.toml` file.
 -   Check out the scripts section in [package.json](./package.json) to see how we build the cursor theme,
     excluding the render scripts. They are useful for converting `.svg` files to `.png` files.
--   yarn is optional, For building XCursors and Windows cursors from `.png` files or resizing them
+-   bun is optional, For building XCursors and Windows cursors from `.png` files or resizing them
     you don't need that. If you want to develop/modify Google Cursor's colors, and bitmaps, or generate a png
-    file from a svg, Then you can use yarn because bitmapper is written in TypeScript.
+    file from a svg, Then you can use bun because bitmapper is written in TypeScript.
 -   Since Google Cursor variants are designed similarly, they share the same hotspot settings so a
     single configuration file `build.toml` is responsible for building all variants. Due to this, you will have
     to change the following options in `ctgen` to build the appropriate variant:
@@ -161,13 +161,13 @@ Run the `uninstall.bat` script packed with the `.zip` archive
 
 -   Python version 3.7 or higher
 -   [clickgen](https://github.com/ful1e5/clickgen)>=2.1.2 (`pip install clickgen`)
--   [yarn](https://github.com/yarnpkg/yarn)
+-   [bun](https://bun.sh)
 
 ### Quick start
 
 1. Install [build prerequisites](#build-prerequisites) on your system
 2. `git clone https://github.com/ful1e5/Google_Cursor`
-3. `cd Google_Cursor && yarn build`
+3. `cd Google_Cursor && bun run build`
 4. See [Installing Google Cursor](#installing-google-cursor).
 
 ### Building
@@ -180,9 +180,9 @@ First make sure you installed the [build prerequisites](#build-prerequisites).
 Now that you have the dependencies, you can try build individual themes from bitmaps and
 customize sizes, target platform, and etc. with the `ctgen` CLI (packed with `clickgen`).
 
-#### `yarn build` aberration
+#### `bun run build` aberration
 
-Here are the default commands we used to build the Google Cursor's variants and packed them into `yarn build`:
+Here are the default commands we used to build the Google Cursor's variants and packed them into `bun run build`:
 
 ```bash
 ctgen build.toml -d 'bitmaps/GoogleDot-Blue' -n 'GoogleDot-Blue' -c 'Blue cursor theme inspired on Google'
@@ -233,13 +233,13 @@ ctgen build.toml -s 16 24 32 -p x11 -d 'bitmaps/GoogleDot-Blue' -n 'GoogleDot-Bl
 
 #### Customize Colors
 
-To customize Google Cursor's color you have to install node dependencies with `yarn install` command.
-After installing dependencies you can customize the colors via `npx cbmp` Node CLI App which packed with
-[cbmp](https://github.com/ful1e5/cbmp) node package.
+To customize Google Cursor's color you have to install dependencies with `bun install` command.
+After installing dependencies you can customize the colors via `bunx cbmp` CLI App which packed with
+[cbmp](https://github.com/ful1e5/cbmp) package.
 
-##### `yarn render` aberration
+##### `bun run render` aberration
 
-`yarn render` deletes the bitmaps of the four default variants and renders them again from [render.json](./render.json),
+`bun run render` deletes the bitmaps of the four default variants and renders them again from [render.json](./render.json),
 which contains the colors of each variant.
 
 > **Note**
@@ -252,8 +252,8 @@ which contains the colors of each variant.
 Lets generate modern GoogleDot with green base color and black outline:
 
 ```bash
-npx cbmp -d 'svg/static' -o 'bitmaps/GoogleDot-Hacker' -bc '#00FE00' -oc '#000000'
-npx cbmp -d 'svg/animated' -o 'bitmaps/GoogleDot-Hacker' -bc '#00FE00' -oc '#000000' --puppeteer -fps 2
+bunx cbmp -d 'svg/static' -o 'bitmaps/GoogleDot-Hacker' -bc '#00FE00' -oc '#000000'
+bunx cbmp -d 'svg/animated' -o 'bitmaps/GoogleDot-Hacker' -bc '#00FE00' -oc '#000000' --puppeteer -fps 2
 ```
 
 After rendering custom color you have to build cursor through `ctgen`:
@@ -267,32 +267,32 @@ Afterwards, Generated theme can be found in the `themes` directory.
 ###### GoogleDot Gruvbox
 
 ```bash
-npx cbmp -d 'svg/static' -o 'bitmaps/GoogleDot-Gruvbox' -bc '#282828' -oc '#EBDBB2'
-npx cbmp -d 'svg/animated' -o 'bitmaps/GoogleDot-Gruvbox' -bc '#282828' -oc '#EBDBB2' --puppeteer -fps 2
+bunx cbmp -d 'svg/static' -o 'bitmaps/GoogleDot-Gruvbox' -bc '#282828' -oc '#EBDBB2'
+bunx cbmp -d 'svg/animated' -o 'bitmaps/GoogleDot-Gruvbox' -bc '#282828' -oc '#EBDBB2' --puppeteer -fps 2
 ctgen build.toml -d 'bitmaps/GoogleDot-Gruvbox' -n 'GoogleDot-Gruvbox' -c 'Groovy GoogleDot cursors.'
 ```
 
 ###### GoogleDot Solarized Dark
 
 ```bash
-npx cbmp -d 'svg/static' -o 'bitmaps/GoogleDot-Solarized-Dark' -bc '#002b36' -oc '#839496'
-npx cbmp -d 'svg/animated' -o 'bitmaps/GoogleDot-Solarized-Dark' -bc '#002b36' -oc '#839496' --puppeteer -fps 2
+bunx cbmp -d 'svg/static' -o 'bitmaps/GoogleDot-Solarized-Dark' -bc '#002b36' -oc '#839496'
+bunx cbmp -d 'svg/animated' -o 'bitmaps/GoogleDot-Solarized-Dark' -bc '#002b36' -oc '#839496' --puppeteer -fps 2
 ctgen build.toml -d 'bitmaps/GoogleDot-Solarized-Dark' -n 'GoogleDot-Solarized-Dark' -c 'Solarized Dark GoogleDot cursors.'
 ```
 
 ###### GoogleDot Solarized Light
 
 ```bash
-npx cbmp -d 'svg/static' -o 'bitmaps/GoogleDot-Solarized-Light' -bc '#839496' -oc '#002b36'
-npx cbmp -d 'svg/animated' -o 'bitmaps/GoogleDot-Solarized-Light' -bc '#839496' -oc '#002b36' --puppeteer -fps 2
+bunx cbmp -d 'svg/static' -o 'bitmaps/GoogleDot-Solarized-Light' -bc '#839496' -oc '#002b36'
+bunx cbmp -d 'svg/animated' -o 'bitmaps/GoogleDot-Solarized-Light' -bc '#839496' -oc '#002b36' --puppeteer -fps 2
 ctgen build.toml -d 'bitmaps/GoogleDot-Solarized-Light' -n 'GoogleDot-Solarized-Light' -c 'Solarized Light GoogleDot cursors.'
 ```
 
 ###### GoogleDot Dracula
 
 ```bash
-npx cbmp -d 'svg/static' -o 'bitmaps/GoogleDot-Dracula' -bc '#282a36' -oc '#f8f8f2'
-npx cbmp -d 'svg/animated' -o 'bitmaps/GoogleDot-Dracula' -bc '#282a36' -oc '#f8f8f2' --puppeteer -fps 2
+bunx cbmp -d 'svg/static' -o 'bitmaps/GoogleDot-Dracula' -bc '#282a36' -oc '#f8f8f2'
+bunx cbmp -d 'svg/animated' -o 'bitmaps/GoogleDot-Dracula' -bc '#282a36' -oc '#f8f8f2' --puppeteer -fps 2
 ctgen build.toml -d 'bitmaps/GoogleDot-Dracula' -n 'GoogleDot-Dracula' -c 'Dracula GoogleDot cursors.'
 ```
 
