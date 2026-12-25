@@ -67,6 +67,36 @@ An OpenSource cursor theme inspired by Google.
 -   Base Color - `#FF0000` (Red)
 -   Outline Color - `#FFFFFF` (White)
 
+### GoogleDot ThaiTea
+
+-   Base Color - `#E4A0A1` (Warm Rose)
+-   Outline Color - `#240000` (Deep Espresso)
+
+### GoogleDot Blueberry
+
+-   Base Color - `#A6A5F9` (Periwinkle)
+-   Outline Color - `#03003A` (Midnight Blue)
+
+### GoogleDot Yogurt
+
+-   Base Color - `#CAE4FA` (Sky Blue)
+-   Outline Color - `#061320` (Deep Navy)
+
+### GoogleDot Strawberry
+
+-   Base Color - `#F3DBFA` (Lilac Pink)
+-   Outline Color - `#43294A` (Deep Plum)
+
+### GoogleDot Mint
+
+-   Base Color - `#D8F182` (Mint Green)
+-   Outline Color - `#232E12` (Dark Olive)
+
+### GoogleDot Vanilla
+
+-   Base Color - `#E3DE84` (Pastel Yellow)
+-   Outline Color - `#101101` (Deep Olive Black)
+
 ## How to get it
 
 ### Easiest Way
@@ -189,6 +219,12 @@ ctgen build.toml -d 'bitmaps/GoogleDot-Blue' -n 'GoogleDot-Blue' -c 'Blue cursor
 ctgen build.toml -d 'bitmaps/GoogleDot-Black' -n 'GoogleDot-Black' -c 'Black cursor theme inspired on Google'
 ctgen build.toml -d 'bitmaps/GoogleDot-White' -n 'GoogleDot-White' -c 'White cursor theme inspired on Google'
 ctgen build.toml -d 'bitmaps/GoogleDot-Red' -n 'GoogleDot-Red' -c 'Red cursor theme inspired on Google'
+ctgen build.toml -d 'bitmaps/GoogleDot-ThaiTea' -n 'GoogleDot-ThaiTea' -c 'Warm rose cursor theme inspired on Google'
+ctgen build.toml -d 'bitmaps/GoogleDot-Blueberry' -n 'GoogleDot-Blueberry' -c 'Periwinkle cursor theme inspired on Google'
+ctgen build.toml -d 'bitmaps/GoogleDot-Yogurt' -n 'GoogleDot-Yogurt' -c 'Sky blue cursor theme inspired on Google'
+ctgen build.toml -d 'bitmaps/GoogleDot-Strawberry' -n 'GoogleDot-Strawberry' -c 'Lilac pink cursor theme inspired on Google'
+ctgen build.toml -d 'bitmaps/GoogleDot-Mint' -n 'GoogleDot-Mint' -c 'Mint green cursor theme inspired on Google'
+ctgen build.toml -d 'bitmaps/GoogleDot-Vanilla' -n 'GoogleDot-Vanilla' -c 'Pastel yellow cursor theme inspired on Google'
 ```
 
 Afterwards, the themes can be found in the `themes` directory.
@@ -239,7 +275,7 @@ After installing dependencies you can customize the colors via `bunx cbmp` CLI A
 
 ##### `bun run render` aberration
 
-`bun run render` deletes the bitmaps of the four default variants and renders them again from [render.json](./render.json),
+`bun run render` deletes the bitmaps of the default variants and renders them again from [render.json](./render.json),
 which contains the colors of each variant.
 
 > **Note**

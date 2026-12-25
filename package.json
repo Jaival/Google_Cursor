@@ -6,11 +6,17 @@
     "puppeteer"
   ],
   "scripts": {
-    "render": "bun -e \"const fs = require('node:fs'); for (const v of ['Blue','Black','White','Red']) fs.rmSync('bitmaps/GoogleDot-' + v, { recursive: true, force: true })\" && bunx cbmp render.json",
+    "render": "bun -e \"const fs = require('node:fs'); for (const v of ['Blue','Black','White','Red','ThaiTea','Blueberry','Yogurt','Strawberry','Mint','Vanilla']) fs.rmSync('bitmaps/GoogleDot-' + v, { recursive: true, force: true })\" && bunx cbmp render.json",
     "build:googledot-blue": "ctgen build.toml -d 'bitmaps/GoogleDot-Blue' -n 'GoogleDot-Blue' -c 'Blue cursor theme inspired on Google'",
     "build:googledot-black": "ctgen build.toml -d 'bitmaps/GoogleDot-Black' -n 'GoogleDot-Black' -c 'Black cursor theme inspired on Google'",
     "build:googledot-white": "ctgen build.toml -d 'bitmaps/GoogleDot-White' -n 'GoogleDot-White' -c 'White cursor theme inspired on Google'",
     "build:googledot-red": "ctgen build.toml -d 'bitmaps/GoogleDot-Red' -n 'GoogleDot-Red' -c 'Red cursor theme inspired on Google'",
-    "build": "bun run build:googledot-blue && bun run build:googledot-black && bun run build:googledot-white && bun run build:googledot-red"
+    "build:googledot-thaitea": "ctgen build.toml -d 'bitmaps/GoogleDot-ThaiTea' -n 'GoogleDot-ThaiTea' -c 'Warm rose cursor theme inspired on Google'",
+    "build:googledot-blueberry": "ctgen build.toml -d 'bitmaps/GoogleDot-Blueberry' -n 'GoogleDot-Blueberry' -c 'Periwinkle cursor theme inspired on Google'",
+    "build:googledot-yogurt": "ctgen build.toml -d 'bitmaps/GoogleDot-Yogurt' -n 'GoogleDot-Yogurt' -c 'Sky blue cursor theme inspired on Google'",
+    "build:googledot-strawberry": "ctgen build.toml -d 'bitmaps/GoogleDot-Strawberry' -n 'GoogleDot-Strawberry' -c 'Lilac pink cursor theme inspired on Google'",
+    "build:googledot-mint": "ctgen build.toml -d 'bitmaps/GoogleDot-Mint' -n 'GoogleDot-Mint' -c 'Mint green cursor theme inspired on Google'",
+    "build:googledot-vanilla": "ctgen build.toml -d 'bitmaps/GoogleDot-Vanilla' -n 'GoogleDot-Vanilla' -c 'Pastel yellow cursor theme inspired on Google'",
+    "build": "bun run build:googledot-blue && bun run build:googledot-black && bun run build:googledot-white && bun run build:googledot-red && bun run build:googledot-thaitea && bun run build:googledot-blueberry && bun run build:googledot-yogurt && bun run build:googledot-strawberry && bun run build:googledot-mint && bun run build:googledot-vanilla"
   }
 }
