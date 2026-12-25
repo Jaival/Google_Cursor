@@ -29,6 +29,12 @@ names["GoogleDot-Blue"]="Blue cursor theme inspired on Google"
 names["GoogleDot-Black"]="Black cursor theme inspired on Google"
 names["GoogleDot-White"]="White cursor theme inspired on Google"
 names["GoogleDot-Red"]="Red cursor theme inspired on Google"
+names["GoogleDot-ThaiTea"]="Warm rose cursor theme inspired on Google"
+names["GoogleDot-Blueberry"]="Periwinkle cursor theme inspired on Google"
+names["GoogleDot-Yogurt"]="Sky blue cursor theme inspired on Google"
+names["GoogleDot-Strawberry"]="Lilac pink cursor theme inspired on Google"
+names["GoogleDot-Mint"]="Mint green cursor theme inspired on Google"
+names["GoogleDot-Vanilla"]="Pastel yellow cursor theme inspired on Google"
 
 # Cleanup old builds
 rm -rf themes bin

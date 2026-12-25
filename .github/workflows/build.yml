@@ -62,19 +62,13 @@ jobs:
           set -euo pipefail
           shopt -s nullglob
           test -d themes
-          x11_count=0
-          win_count=0
-          for dir in themes/*/; do
-            name="${dir%/}"
-            if [[ "$name" == *-Windows ]]; then
-              test -f "${name}/install.inf"
-              win_count=$((win_count + 1))
-            else
-              test -f "${name}/index.theme"
-              test -d "${name}/cursors"
-              test -n "$(ls -A "${name}/cursors")"
-              x11_count=$((x11_count + 1))
-            fi
+          checked=0
+          for dir in bitmaps/*/; do
+            name="$(basename "${dir%/}")"
+            test -f "themes/${name}/index.theme"
+            test -d "themes/${name}/cursors"
+            test -n "$(ls -A "themes/${name}/cursors")"
+            test -f "themes/${name}-Windows/install.inf"
+            checked=$((checked + 1))
           done
-          test "$x11_count" -gt 0
-          test "$win_count" -gt 0
+          test "$checked" -gt 0

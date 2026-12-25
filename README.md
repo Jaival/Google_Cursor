@@ -1,18 +1,17 @@
+### Open For Work On [Upwork](https://www.upwork.com/freelancers/~01560515c0c2cc3df1)
+
 # Google Cursor
 
 An OpenSource cursor theme inspired by Google.
 
-[![Build](https://github.com/ful1e5/Google_Cursor/workflows/build/badge.svg)](https://github.com/ful1e5/Google_Cursor/actions?query=workflow%3Abuild)
+> Fork of [ful1e5/Google_Cursor](https://github.com/ful1e5/Google_Cursor) (originally created by [Abdulkaiz Khatri](https://github.com/ful1e5)) with additional pastel color variants, updated `cbmp` rendering, and automated releases.
+
+[![Build](https://github.com/Jaival/Google_Cursor/actions/workflows/build.yml/badge.svg)](https://github.com/Jaival/Google_Cursor/actions/workflows/build.yml)
 
 ## Notes
 
 -   All cursor's SVG files are found in [svg](./svg) directory or you can also find them on
     [Figma](https://www.figma.com/file/i7nfGDWCTWlNJlnhmvHDfh/Google-Cursor?node-id=0%3A1).
-
-<!-- If you're interested, you can learn more about "sponsor-spotlight" on
- https://dev.to/ful1e5/lets-give-recognition-to-those-supporting-our-work-on-github-sponsors-b00 -->
-
-![shoutout-sponsors](https://sponsor-spotlight.vercel.app/sponsor?login=ful1e5)
 
 ---
 
@@ -67,12 +66,42 @@ An OpenSource cursor theme inspired by Google.
 -   Base Color - `#FF0000` (Red)
 -   Outline Color - `#FFFFFF` (White)
 
+### GoogleDot ThaiTea
+
+-   Base Color - `#E4A0A1` (Warm Rose)
+-   Outline Color - `#240000` (Deep Espresso)
+
+### GoogleDot Blueberry
+
+-   Base Color - `#A6A5F9` (Periwinkle)
+-   Outline Color - `#03003A` (Midnight Blue)
+
+### GoogleDot Yogurt
+
+-   Base Color - `#CAE4FA` (Sky Blue)
+-   Outline Color - `#061320` (Deep Navy)
+
+### GoogleDot Strawberry
+
+-   Base Color - `#F3DBFA` (Lilac Pink)
+-   Outline Color - `#43294A` (Deep Plum)
+
+### GoogleDot Mint
+
+-   Base Color - `#D8F182` (Mint Green)
+-   Outline Color - `#232E12` (Dark Olive)
+
+### GoogleDot Vanilla
+
+-   Base Color - `#E3DE84` (Pastel Yellow)
+-   Outline Color - `#101101` (Deep Olive Black)
+
 ## How to get it
 
 ### Easiest Way
 
 You can download latest `stable` & `development` releases from
-[Release Page](https://github.com/ful1e5/Google_Cursor/releases).
+[Release Page](https://github.com/Jaival/Google_Cursor/releases).
 
 ### Packages
 
@@ -166,7 +195,7 @@ Run the `uninstall.bat` script packed with the `.zip` archive
 ### Quick start
 
 1. Install [build prerequisites](#build-prerequisites) on your system
-2. `git clone https://github.com/ful1e5/Google_Cursor`
+2. `git clone https://github.com/Jaival/Google_Cursor`
 3. `cd Google_Cursor && bun run build`
 4. See [Installing Google Cursor](#installing-google-cursor).
 
@@ -189,6 +218,12 @@ ctgen build.toml -d 'bitmaps/GoogleDot-Blue' -n 'GoogleDot-Blue' -c 'Blue cursor
 ctgen build.toml -d 'bitmaps/GoogleDot-Black' -n 'GoogleDot-Black' -c 'Black cursor theme inspired on Google'
 ctgen build.toml -d 'bitmaps/GoogleDot-White' -n 'GoogleDot-White' -c 'White cursor theme inspired on Google'
 ctgen build.toml -d 'bitmaps/GoogleDot-Red' -n 'GoogleDot-Red' -c 'Red cursor theme inspired on Google'
+ctgen build.toml -d 'bitmaps/GoogleDot-ThaiTea' -n 'GoogleDot-ThaiTea' -c 'Warm rose cursor theme inspired on Google'
+ctgen build.toml -d 'bitmaps/GoogleDot-Blueberry' -n 'GoogleDot-Blueberry' -c 'Periwinkle cursor theme inspired on Google'
+ctgen build.toml -d 'bitmaps/GoogleDot-Yogurt' -n 'GoogleDot-Yogurt' -c 'Sky blue cursor theme inspired on Google'
+ctgen build.toml -d 'bitmaps/GoogleDot-Strawberry' -n 'GoogleDot-Strawberry' -c 'Lilac pink cursor theme inspired on Google'
+ctgen build.toml -d 'bitmaps/GoogleDot-Mint' -n 'GoogleDot-Mint' -c 'Mint green cursor theme inspired on Google'
+ctgen build.toml -d 'bitmaps/GoogleDot-Vanilla' -n 'GoogleDot-Vanilla' -c 'Pastel yellow cursor theme inspired on Google'
 ```
 
 Afterwards, the themes can be found in the `themes` directory.
@@ -239,7 +274,7 @@ After installing dependencies you can customize the colors via `bunx cbmp` CLI A
 
 ##### `bun run render` aberration
 
-`bun run render` deletes the bitmaps of the four default variants and renders them again from [render.json](./render.json),
+`bun run render` deletes the bitmaps of the default variants and renders them again from [render.json](./render.json),
 which contains the colors of each variant.
 
 > **Note**
@@ -298,7 +333,7 @@ ctgen build.toml -d 'bitmaps/GoogleDot-Dracula' -n 'GoogleDot-Dracula' -c 'Dracu
 
 # Bugs
 
-Bugs should be reported [here](https://github.com/ful1e5/Google_Cursor/issues) on the Github issues page.
+Bugs should be reported [here](https://github.com/Jaival/Google_Cursor/issues) on the Github issues page.
 
 # Getting Help
 
